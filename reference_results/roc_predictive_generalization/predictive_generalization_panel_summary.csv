@@ -1,0 +1,2 @@
+n_generalization_scenarios,n_pass,pass_rate,min_tpr,max_fpr,mean_tpr,mean_fpr,all_pass
+6,5,0.8333333333333334,1.0,0.06060606060606061,1.0,0.015974250032247807,False

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use ADULIS in research, please cite this software and the associated thesis or publication."
+title: "ADULIS Framework: Distributed Adaptive Street-Lighting Simulation"
+type: software
+authors:
+  - family-names: "Sáenz-Peñafiel"
+    given-names: "Juan José"
+version: 1.0.0
+date-released: 2026-12-17
+license: MIT
+keywords:
+  - adaptive street lighting
+  - distributed control
+  - energy efficiency
+  - urban lighting
+  - simulation
